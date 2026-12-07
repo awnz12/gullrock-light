@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gullrock Light — A Tiny Lighthouse Mystery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ======================= GAME STAGE ======================= -->
+  <header id="sceneHeader">
+    <div id="sceneTitle">Gullrock Light</div>
+    <div id="sceneSub">A tiny lighthouse mystery</div>
+    <div id="objective">Tonight's task: relight the great lamp before the supply ship reaches the rocks.</div>
+  </header>
+
+  <main id="stage">
+    <div id="sceneArt"></div>
+    <div id="beam" class="hidden"></div>
+    <div id="hotspots"></div>
+    <div id="tooltip" class="hidden"></div>
+    <div id="toast" class="hidden"></div>
+  </main>
+
+  <!-- ======================= NARRATION ======================= -->
+  <section id="narration" title="Click to continue">
+    <div id="speaker"></div>
+    <p id="narrationText">…</p>
+    <div id="narrationHint">▼ click to continue</div>
+  </section>
+
+  <!-- ======================= INVENTORY ======================= -->
+  <footer id="inventoryBar">
+    <div id="inventoryLabel">Satchel</div>
+    <div id="inventory"></div>
+    <div id="selectedHint">Click an item, then click where to use it. Click two items to combine them.</div>
+  </footer>
+
+  <!-- ======================= TITLE SCREEN ======================= -->
+  <div id="titleScreen">
+    <div id="titleArt"></div>
+    <div id="titlePanel">
+      <h1>Gullrock Light</h1>
+      <p class="tagline">The lamp has gone dark on the stormiest night of the year —<br>
+      and the supply ship is already on the water.</p>
+      <p class="credits">A hand-drawn point-and-click mystery in four scenes.<br>
+      Find, fetch, fix… and light the way home.</p>
+      <button id="startBtn">▶&nbsp; Begin the Night Watch</button>
+      <p class="controls">Mouse only · Click objects to explore · Combine items in your satchel</p>
+    </div>
+  </div>
+
+  <!-- ======================= WIN SCREEN ======================= -->
+  <div id="winScreen" class="hidden">
+    <div id="winPanel">
+      <div id="winBeam">✦</div>
+      <h1>The Light Sails On</h1>
+      <p id="winText">The great lamp blooms gold over the water. Far below, the supply ship
+      sounds its horn — two long, grateful notes — and turns safely toward the harbour.
+      Gullrock Light burns bright again, and not a soul on the sea is lost tonight.</p>
+      <p id="winStats"></p>
+      <p id="winRank"></p>
+      <button id="againBtn">↻&nbsp; Play Again</button>
+    </div>
+  </div>
+
+</div>
+<script src="game.js"></script>
+</body>
+</html>
